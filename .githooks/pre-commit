@@ -1,0 +1,9 @@
+#!/bin/sh
+# Impide confirmar un cambio del API si RUTAS_API.md no está al día.
+if git diff --cached --name-only | grep -qE '^(apps/api/src/|RUTAS_API\.md$)'; then
+  npm run --silent rutas:comprobar || exit 1
+  if ! git diff --quiet -- RUTAS_API.md; then
+    echo 'RUTAS_API.md tiene cambios sin incluir. Ejecuta: git add RUTAS_API.md'
+    exit 1
+  fi
+fi
