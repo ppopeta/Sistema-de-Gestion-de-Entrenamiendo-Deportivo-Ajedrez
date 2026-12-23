@@ -1,0 +1,14 @@
+{
+  "name": "@ajedrez/nucleo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "chessops": "^0.15.2"
+  },
+  "scripts": {
+    "tipos": "tsc",
+    "test": "vitest run"
+  }
+}
