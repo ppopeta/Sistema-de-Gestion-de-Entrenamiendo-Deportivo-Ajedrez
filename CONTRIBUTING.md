@@ -1,6 +1,6 @@
 # Cómo trabajamos en este repositorio
 
-Somos dos personas. Estas reglas existen para no pisarnos el trabajo.
+Por ahora trabaja una sola persona. Estas reglas mantienen `develop` siempre funcionando y ya sirven para cuando se sume alguien más.
 
 ## Ramas
 
@@ -27,7 +27,7 @@ Ejemplos: `feat/motor-de-analisis`, `fix/coronacion-en-tablet`.
    ```
    git push -u origin feat/mi-cambio
    ```
-5. La otra persona lo revisa. Se integra con su aprobación y el CI en verde.
+5. Lee los cambios completos en la pestaña **Files changed** y espera a que el CI esté en verde.
 6. Se integra con **Squash and merge** y se borra la rama.
 
 Si `develop` avanzó mientras trabajabas, tráelo a tu rama con `git merge develop` y resuelve ahí los conflictos.
@@ -59,7 +59,7 @@ Si se te olvida, el commit se rechaza en tu equipo y el CI falla en el pull requ
 
 ## Pasar `develop` a `main`
 
-Solo cuando todo está terminado y ambas personas están de acuerdo:
+Solo cuando todo está terminado:
 
 1. Abre un pull request de `develop` hacia `main`.
 2. Intégralo con **Create a merge commit**, no con squash, para que las dos ramas no se separen.
@@ -69,4 +69,12 @@ Solo cuando todo está terminado y ambas personas están de acuerdo:
 
 - `git push --force` sobre `develop` o `main`.
 - Subir contraseñas, claves o archivos `.env`. Los nombres de las variables van en `.env.example`, sin valores reales.
-- Integrar tu propio pull request sin que la otra persona lo revise.
+- Integrar un pull request con el CI en rojo.
+
+## Si se suma otra persona
+
+Cada pull request lo revisa y lo aprueba quien no lo escribió.
+
+## Licencia
+
+El proyecto usa la licencia [GPL versión 3 o posterior](LICENSE). Lo que se aporte aquí se publica con esa misma licencia, y solo se pueden agregar librerías compatibles con ella.

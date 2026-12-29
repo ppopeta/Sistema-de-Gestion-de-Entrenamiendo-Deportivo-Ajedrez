@@ -1,4 +1,4 @@
-# Pull Request — SIGD
+# Pull request: entrenamiento de ajedrez
 
 ## Descripción
 <!-- Breve resumen del cambio. ¿Qué problema resuelve o qué funcionalidad agrega? -->
@@ -25,7 +25,7 @@
 - [ ] La documentación se actualizó si es necesario
 - [ ] El pipeline de CI pasa (build + tests)
 - [ ] No se incluyen secretos ni credenciales en el código
-- [ ] Los cambios son trazables (dato crítico para registros de asistencia)
+- [ ] Si cambió una ruta del API, `RUTAS_API.md` está al día
 
 ## Notas
-<!-- Cualquier otra información relevante para el revisor -->
+<!-- Cualquier otra información relevante para quien revise -->

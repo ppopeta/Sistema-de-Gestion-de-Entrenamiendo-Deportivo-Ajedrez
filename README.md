@@ -17,3 +17,9 @@ La web queda en http://localhost:5173 y el API en http://localhost:3000/api.
 
 - [Cómo trabajamos con git](CONTRIBUTING.md)
 - [Rutas del API](RUTAS_API.md)
+
+## Licencia
+
+Este programa es software libre: puedes usarlo, modificarlo y distribuirlo según la [GNU General Public License](LICENSE), versión 3 o cualquier versión posterior. Se ofrece sin ninguna garantía.
+
+Usa [chessground](https://github.com/lichess-org/chessground) y [chessops](https://github.com/niklasf/chessops), que tienen la misma licencia.
